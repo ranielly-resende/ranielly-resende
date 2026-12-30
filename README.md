@@ -1,5 +1,6 @@
 
 ![Ranielly Resende — Dados e Tecnologia](./Ranielly%20Resende_%20Dados%20e%20Tecnologia.png)
+## Sobre mim
 Sou profissional de tecnologia com experiência em análise de dados, Business Intelligence, automação de processos e desenvolvimento de soluções digitais.
 
 Minha trajetória é marcada pela construção de dashboards, análise de indicadores, estruturação e tratamento de dados, integração de ferramentas e desenvolvimento de soluções voltadas à eficiência operacional e à tomada de decisão.
