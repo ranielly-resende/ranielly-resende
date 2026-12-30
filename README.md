@@ -3,6 +3,12 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1800&color=192B46&center=true&vCenter=true&width=600&lines=Conectando+dados+e+pessoas.;Transformando+processos.;Construindo+solu%C3%A7%C3%B5es." alt="Apresentação animada" />
 </p>
+## Minha atividade no GitHub
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ranielly-resende&show_icons=true&hide_border=true&bg_color=192B46&title_color=E8A1BD&text_color=FAF6F0&icon_color=83D3B6&locale=pt-br" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranielly-resende&layout=compact&hide_border=true&bg_color=192B46&title_color=E8A1BD&text_color=FAF6F0&locale=pt-br" />
+</p>
 ## Sobre mim
 Sou profissional de tecnologia com experiência em análise de dados, Business Intelligence, automação de processos e desenvolvimento de soluções digitais.
 
