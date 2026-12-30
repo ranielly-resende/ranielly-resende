@@ -1,5 +1,8 @@
 
 ![Ranielly Resende — Dados e Tecnologia](./Ranielly%20Resende_%20Dados%20e%20Tecnologia.png)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1800&color=83D3B6&center=true&vCenter=true&width=600&lines=Conectando+dados+e+pessoas.;Transformando+processos.;Construindo+solu%C3%A7%C3%B5es." alt="Apresentação animada" />
+</p>
 ## Sobre mim
 Sou profissional de tecnologia com experiência em análise de dados, Business Intelligence, automação de processos e desenvolvimento de soluções digitais.
 
